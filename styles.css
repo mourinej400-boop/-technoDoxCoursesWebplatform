@@ -1,0 +1,284 @@
+/* ==========================================================================
+   1. CSS CUSTOM PROPERTIES (VARIABLES)
+   Modern best practice: Define colors and spacing in :root so you can 
+   change the entire website's theme from one single place.
+   ========================================================================== */
+:root {
+  --color-primary: #0f172a;      /* Deep Navy / Slate for authority */
+  --color-secondary: #2563eb;    /* Vibrant Tech Blue */
+  --color-accent: #f97316;       /* Energetic Orange for highlights */
+  --color-bg: #f1f5f9;           /* Soft light-gray background (easier on eyes than silver) */
+  --color-surface: #ffffff;      /* Crisp white for cards */
+  --color-text-main: #1e293b;    /* Dark slate for high-contrast readable text */
+  --color-text-muted: #64748b;   /* Muted gray for subtitles */
+  --radius-lg: 16px;
+  --radius-md: 10px;
+  --shadow-sm: 0 4px 6px -1px rgba(0, 0, 0, 0.07);
+  --shadow-lg: 0 12px 24px -6px rgba(15, 23, 42, 0.15);
+}
+
+/* ==========================================================================
+   2. MODERN CSS RESET & BASE TYPOGRAPHY
+   ========================================================================== */
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  /* Enables smooth scrolling when clicking anchor links like #services */
+  scroll-behavior: smooth;
+}
+
+body {
+  /* Modern system font stack: loads fast and looks clean on Windows, Mac, and Mobile */
+  font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  background-color: var(--color-bg);
+  color: var(--color-text-main);
+  line-height: 1.6;
+}
+
+/* Reusable centered wrapper so content doesn't stretch too wide on big monitors */
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* ==========================================================================
+   3. HERO HEADER STYLING
+   Replaced oversized 100px padding and 40px text with balanced proportions
+   and a modern linear-gradient background.
+   ========================================================================== */
+.hero {
+  background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-secondary) 100%);
+  color: #ffffff;
+  text-align: center;
+  padding: 64px 20px;
+  margin-bottom: 40px;
+  border-bottom: 5px solid var(--color-accent);
+}
+
+.badge {
+  display: inline-block;
+  background-color: rgba(255, 255, 255, 0.15);
+  color: #ffffff;
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  padding: 6px 14px;
+  border-radius: 50px;
+  margin-bottom: 16px;
+}
+
+.hero h1 {
+  /* clamp() automatically scales font size between mobile (2rem) and desktop (3rem) */
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 800;
+  line-height: 1.2;
+  margin-bottom: 12px;
+}
+
+.hero-subtitle {
+  font-size: 1.15rem;
+  color: #e2e8f0;
+  max-width: 600px;
+  margin: 0 auto 28px auto;
+}
+
+.btn-primary {
+  display: inline-block;
+  background-color: var(--color-accent);
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 700;
+  padding: 12px 28px;
+  border-radius: 8px;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.btn-primary:hover {
+  background-color: #ea580c;
+  transform: translateY(-2px);
+}
+
+/* ==========================================================================
+   4. SECTION CONTAINERS & HEADINGS
+   ========================================================================== */
+.card-section {
+  background-color: var(--color-surface);
+  padding: 36px;
+  margin-bottom: 36px;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+}
+
+.section-header {
+  margin-bottom: 28px;
+  border-left: 4px solid var(--color-accent);
+  padding-left: 16px;
+}
+
+.section-header h2 {
+  font-size: 1.75rem;
+  color: var(--color-primary);
+  margin-bottom: 4px;
+}
+
+.section-subtitle {
+  color: var(--color-text-muted);
+  font-size: 1rem;
+}
+
+/* ==========================================================================
+   5. FEATURES LIST (REPLACES UNSTYLED <ul>)
+   Fixes the issue where bullets overflowed the left edge of the box.
+   ========================================================================== */
+.features-grid {
+  list-style: none; /* Removes default broken bullets */
+  display: grid;
+  /* Automatically fits as many 280px columns as the screen allows */
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.feature-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  background-color: var(--color-bg);
+  padding: 18px;
+  border-radius: var(--radius-md);
+  border: 1px solid #e2e8f0;
+}
+
+.check-icon {
+  background-color: var(--color-secondary);
+  color: #ffffff;
+  font-weight: bold;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.feature-item strong {
+  display: block;
+  color: var(--color-primary);
+  font-size: 1.05rem;
+  margin-bottom: 4px;
+}
+
+.feature-item p {
+  font-size: 0.92rem;
+  color: var(--color-text-muted);
+  line-height: 1.4;
+}
+
+/* ==========================================================================
+   6. SERVICE IMAGE CARDS GRID (5 EMBEDDED IMAGES)
+   ========================================================================== */
+.image-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+  gap: 24px;
+}
+
+.service-card {
+  background-color: var(--color-surface);
+  border: 1px solid #e2e8f0;
+  border-radius: var(--radius-md);
+  overflow: hidden; /* Clips image corners so they match the card's border-radius */
+  box-shadow: var(--shadow-sm);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+/* Subtle interactive lift when hovering over a card */
+.service-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-lg);
+}
+
+.service-card img {
+  width: 100%;
+  height: 190px;
+  /* object-fit: cover ensures images fill the box cleanly without stretching or squishing */
+  object-fit: cover;
+  display: block;
+}
+
+.card-body {
+  padding: 20px;
+  position: relative;
+}
+
+.step-number {
+  display: inline-block;
+  font-size: 0.78rem;
+  font-weight: 800;
+  color: var(--color-accent);
+  background-color: #fff7ed;
+  padding: 3px 10px;
+  border-radius: 4px;
+  margin-bottom: 8px;
+}
+
+.card-body h3 {
+  font-size: 1.2rem;
+  color: var(--color-primary);
+  margin-bottom: 8px;
+}
+
+.card-body p {
+  font-size: 0.95rem;
+  color: var(--color-text-muted);
+  line-height: 1.5;
+}
+
+/* ==========================================================================
+   7. FOOTER STYLING
+   ========================================================================== */
+.site-footer {
+  background-color: var(--color-primary);
+  color: #cbd5e1;
+  text-align: center;
+  padding: 24px 20px;
+  font-size: 0.9rem;
+  margin-top: 40px;
+}
+
+/* ==========================================================================
+   8. RESPONSIVE DESIGN (MOBILE TWEAKS)
+   ========================================================================== */
+@media (max-width: 600px) {
+  .hero {
+    padding: 44px 16px;
+  }
+
+  .card-section {
+    padding: 24px 18px;
+  }
+}
+
+/*
+.badg {
+  background-color: #3c4c65;
+  border-radius: 30px;
+  margin-bottom: 1.5rem;
+  max-width: fit-content;
+  padding-inline: 1%;
+  padding-bottom: 0.2rem;
+  padding-top: 0.2rem;
+  align-items: center;
+  position-area: if();
+  
+}
+  */

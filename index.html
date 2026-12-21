@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <!-- Ensures proper scaling and touch zooming on mobile devices -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- SEO Best Practice: Always give your page a descriptive title and meta description -->
+  <meta name="description" content="TechnoDox Computing College - Professional IT training, hardware & software repair, and mobile device services.">
+  <title>TechnoDox Computing College | Technical Solutions & Training</title>
+  
+  <!-- Links our external stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- =====================================================================
+       HERO HEADER SECTION
+       Uses semantic <header> tag. Fixed grammar, capitalization, and added
+       a Call-to-Action (CTA) button for better User Experience (UX).
+       ===================================================================== -->
+  <header class="hero">
+    <div class="container">
+      <span class="badge">Global Technical Solutions &amp; Training</span>
+      <h1>TechnoDox Computing College</h1>
+      <p class="hero-subtitle">
+        Skills for a brighter future — putting technology in your hands.
+      </p>
+      <a href="#services" class="btn-primary">Explore Our Services</a>
+    </div>
+  </header>
+
+  <!-- =====================================================================
+       MAIN CONTENT AREA
+       Semantic <main> wraps the primary content of the document.
+       ===================================================================== -->
+  <main class="container">
+
+    <!-- ===================================================================
+         SECTION 1: CORE IT & BUSINESS SOLUTIONS
+         Converted the plain list into a modern 2-column feature layout.
+         =================================================================== -->
+    <section class="card-section" aria-labelledby="courses-heading">
+      <div class="section-header">
+        <h2 id="courses-heading">TechnoDox Courses &amp; IT Solutions</h2>
+        <p class="section-subtitle">Keep your business and career running smoothly</p>
+      </div>
+
+      <!-- Using a grid class on the <ul> turns standard bullets into clean cards -->
+      <ul class="features-grid">
+        <li class="feature-item">
+          <span class="check-icon" aria-hidden="true">&#10003;</span>
+          <div>
+            <strong>Hardware &amp; Software Repair</strong>
+            <p>Complete diagnostics and hands-on system troubleshooting.</p>
+          </div>
+        </li>
+        <li class="feature-item">
+          <span class="check-icon" aria-hidden="true">&#10003;</span>
+          <div>
+            <strong>System Upgrades</strong>
+            <p>RAM, SSD, and operating system enhancements for speed.</p>
+          </div>
+        </li>
+        <li class="feature-item">
+          <span class="check-icon" aria-hidden="true">&#10003;</span>
+          <div>
+            <strong>Virus &amp; Malware Removal</strong>
+            <p>Deep security sweeps to protect your sensitive files.</p>
+          </div>
+        </li>
+        <li class="feature-item">
+          <span class="check-icon" aria-hidden="true">&#10003;</span>
+          <div>
+            <strong>Data Recovery</strong>
+            <p>Safe retrieval of lost documents from damaged drives.</p>
+          </div>
+        </li>
+        <li class="feature-item">
+          <span class="check-icon" aria-hidden="true">&#10003;</span>
+          <div>
+            <strong>Performance Optimization</strong>
+            <p>Fine-tuning background processes for peak efficiency.</p>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <!-- ===================================================================
+         SECTION 2: DEVICE CARE & ACCESSORIES (WITH EMBEDDED IMAGES)
+         Upgraded from a plain <ol> into an image-card grid.
+         NOTE: Replace the 'src' paths with your own local image files 
+         (e.g., src="images/screen-repair.jpg") when ready!
+         =================================================================== -->
+    <section id="services" class="card-section" aria-labelledby="device-heading">
+      <div class="section-header">
+        <h2 id="device-heading">Stay Connected Anytime, Anywhere</h2>
+        <p class="section-subtitle">Fast, reliable mobile and computer hardware care</p>
+      </div>
+
+      <div class="image-grid">
+        
+        <!-- CARD 1: Screen Replacement (Fixed typo: "scren" -> "Screen") -->
+        <article class="service-card">
+          <!-- loading="lazy" improves page speed by loading off-screen images only when scrolled to -->
+          <img 
+            src="Assests/images/Professional Screen Replacement Workshop.png"  
+            alt="Technician replacing a cracked smartphone screen" 
+            loading="lazy"
+          >
+          <div class="card-body">
+            <span class="step-number">01</span>
+            <h3>Screen Replacement</h3>
+            <p>High-clarity replacement displays for laptops, tablets, and smartphones.</p>
+          </div>
+        </article>
+
+        <!-- CARD 2: Battery Replacement -->
+        <article class="service-card">
+          <img 
+            src="Assests/images/Professional Smartphone Battery Replacement Ad.png"
+            alt="Device battery testing and power replacement" 
+            loading="lazy"
+          >
+          <div class="card-body">
+            <span class="step-number">02</span>
+            <h3>Battery Replacement</h3>
+            <p>Restore all-day power with genuine, long-lasting replacement batteries.</p>
+          </div>
+        </article>
+
+        <!-- CARD 3: Software Update -->
+        <article class="service-card">
+          <img 
+            src="Assests/images/TechnoDox Software Update Banner.png" 
+            alt="Computer screen showing software update and system code" 
+            loading="lazy"
+          >
+          <div class="card-body">
+            <span class="step-number">03</span>
+            <h3>Software Update</h3>
+            <p>Latest OS installations, driver patches, and essential productivity suites.</p>
+          </div>
+        </article>
+
+        <!-- CARD 4: Performance Check -->
+        <article class="service-card">
+          <img 
+            src="Assests/images/Performance Check.jpg" 
+            alt="System performance diagnostics dashboard on a monitor" 
+            loading="lazy"
+          >
+          <div class="card-body">
+            <span class="step-number">04</span>
+            <h3>Performance Check</h3>
+            <p>Full thermal, memory, and hardware health benchmarking.</p>
+          </div>
+        </article>
+
+        <!-- CARD 5: Accessories Available (Fixed typo: "accesories" -> "Accessories") -->
+        <article class="service-card">
+          <img 
+            src="Assests/images/Accessories.jpg" 
+            alt="Collection of computer accessories including mouse, cables, and headphones" 
+            loading="lazy"
+          >
+          <div class="card-body">
+            <span class="step-number">05</span>
+            <h3>Accessories Available</h3>
+            <p>Chargers, keyboards, mice, protective cases, and storage drives in stock.</p>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- =====================================================================
+       FOOTER SECTION
+       Professional pages always close with copyright and brand info.
+       ===================================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 TechnoDox Computing College. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
